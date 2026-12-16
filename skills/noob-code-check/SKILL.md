@@ -1,7 +1,6 @@
 ---
 name: "noob-code-check"
 description: "Read the GitHub repo of an app or website after a release, or when someone new joins the product, and turn what you find into a short list of plain-English improvement suggestions to keep or share. For product people and executives, no coding needed. Use when the user types /noob-code-check or asks for a noob code check."
-license: "MIT"
 metadata:
   author: "Stelios Strongylis"
   source: "https://github.com/steliosstrong/skills"
