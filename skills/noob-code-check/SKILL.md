@@ -4,6 +4,10 @@ description: "Read the GitHub repo of an app or website after a release, or when
 metadata:
   author: "Stelios Strongylis"
   source: "https://github.com/steliosstrong/skills"
+  title: "Noob code check"
+  summary: "Understand what was built and what to fix, with no code reading."
+  you-get: "An easy to read, non-technical report"
+  group: "Check"
 ---
 
 # Noob Code Check

@@ -5,6 +5,10 @@ license: "MIT"
 metadata:
   author: "Stelios Strongylis"
   source: "https://github.com/steliosstrong/skills"
+  title: "UI stress test"
+  summary: "Test a design with the worst real data before users see it."
+  you-get: "A report of glitches, with fixes"
+  group: "Check"
 ---
 
 # UI Stress Test

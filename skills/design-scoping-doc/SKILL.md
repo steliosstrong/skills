@@ -5,6 +5,10 @@ license: "MIT"
 metadata:
   author: "Stelios Strongylis"
   source: "https://github.com/steliosstrong/skills"
+  title: "Design scoping doc"
+  summary: "Set the look, feel and screens before any design starts."
+  you-get: "A design brief"
+  group: "Plan"
 ---
 
 # Design Scoping Doc
