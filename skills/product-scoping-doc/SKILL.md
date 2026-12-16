@@ -1,6 +1,6 @@
 ---
 name: "product-scoping-doc"
-description: "Draft minimal, prose-first product scoping documents for any project or company. Use whenever the user asks to create, draft, write, or revise a scoping doc, product scope, spec, feature scope, project brief, or one-pager, or says things like \"scope this out\", \"write a scoping draft\", \"spec page for X\", or \"shorten this into a scoping doc\". Runs a short structured interview first, then produces a compact team-first doc with an exec summary on top: prose-first, around seven sections, soft three-page ceiling, with a testable success measure and always ending with open questions to drive decisions."
+description: "Draft minimal, prose-first product scoping documents for any project or company. Use whenever the user asks to create, draft, write, or revise a scoping doc, product scope, spec, feature scope, project brief, or one-pager, or says things like \"scope this out\", \"write a scoping draft\", \"spec page for X\", \"shorten this into a scoping doc\", or \"turn this conversation into a scope\". Runs a short structured interview first, or drafts straight from the current conversation when asked, then produces a compact team-first doc with an exec summary on top: prose-first, around seven sections, soft three-page ceiling, with a testable success measure and always ending with open questions to drive decisions."
 license: "MIT"
 metadata:
   author: "Stelios Strongylis"
@@ -25,7 +25,15 @@ House style, non-negotiable:
 - Soft ceiling of three pages: exec summary readable in a minute, full doc in seven. The extra page is for evidence and success measures, never for more sections or longer prose
 - Every doc ends with Open questions: real decisions, not rhetorical filler
 
-## Step 1 — Interview before drafting
+## Step 1: Interview, or draft from this conversation
+
+**From this conversation.** Use this when the user asks to turn what was already discussed into a scope ("write up what we discussed", "turn this conversation into a scope"). Skip the interview and draft straight away from what was said:
+- Use only what the user said or agreed to. An idea that was floated but never agreed goes to Open questions.
+- Choose single scope or phased yourself, as in "You decide" below.
+- Put every gap under Open questions, each with a suggested answer the user can accept with a yes.
+- If the conversation never made clear what the problem is or who has it, ask about that only, in one question, then draft.
+
+**Interview.** Use this in every other case.
 
 Never draft from a bare title. Ask 3–6 targeted questions first (use AskUserQuestion when available). If the user already provided a rich brief, skip questions that are answered and confirm only the gaps. Cover:
 
@@ -43,7 +51,7 @@ Never draft from a bare title. Ask 3–6 targeted questions first (use AskUserQu
 
 If answers stay thin after the first round, run one shorter second round (2–3 questions) aimed at unknown unknowns the writer may not have considered — e.g., who else is affected by this, what happens if we do nothing, what similar effort failed before and why, who could veto this late. Then draft regardless, marking remaining gaps as open questions. Never invent content.
 
-## Step 2 — Structure
+## Step 2: Structure
 
 Use these sections in order. Skip what doesn't apply. Don't add others unless truly needed.
 
@@ -78,6 +86,18 @@ Tight bullets: what this explicitly will not address. Prevents scope-creep debat
 
 Non-goals stay in every variant.
 
+**Key user stories:** two or three, never more, placed just before Non-goals. When phased, they cover the first phase only. Each takes two lines:
+
+- As a [who], I want to [need], so that [benefit].
+  How we'll know it works: [one thing anyone can see or try, with no technical knowledge].
+
+For example:
+
+- As a guest, I want to change my booking date, so that I don't have to call the hotel.
+  How we'll know it works: a guest changes the date alone and receives a confirmation.
+
+Write them yourself from what the user told you; never ask the user to write them or add interview questions for them. Pick the stories that would make the effort pointless if they failed. Describe the need, never the screen or the technology. Skip this part when nobody uses the result directly, such as a policy or an internal decision.
+
 ### 4. Success and bets
 Three to five sentences. Name the goal, then one measure that shows progress toward it and one guardrail that must not get worse, with the baseline when known. State the riskiest assumption as a hypothesis that can be proven wrong, and the result that would make the team stop or re-scope. If the user gave no measure, skip this section and put the missing measure under Open questions.
 
@@ -101,12 +121,14 @@ Mandatory, always last. 3–6 real decisions the team or leadership must make, e
 - Stay on the problem: if a sentence describes how to build something, cut it or move it to Open questions
 - Remove ambiguity before polish: an AI tool reading this doc will guess instead of asking, so any term or boundary that can be read two ways is defined in a few words or moved to Open questions
 
-## Step 3 — Output
+## Step 3: Output
 
 Ask the user where the doc should land each time:
 - **Markdown file** — default; save to the outputs folder and present it
 - **Google Doc** — if a Drive connector is available, create it in the folder the user names
 - **Other tool** (Notion, Confluence, docx) — use the matching connector or skill if available
+
+When presenting the draft, show the user stories in chat and ask one thing: "Do these stories look right? Reply yes, or tell me what to change." If you drafted from the conversation, also say in one line whether you chose single scope or phased, and list the suggested answers to the open questions so the user can reply yes or correct them.
 
 If updating an existing scoping doc, preserve its structure; don't reintroduce removed sections.
 
@@ -132,6 +154,12 @@ If updating an existing scoping doc, preserve its structure; don't reintroduce r
 
 **Phase B: [name]**
 [What's deferred and why.]
+
+**Key user stories**
+- As a [who], I want to [need], so that [benefit].
+  How we'll know it works: [something anyone can see or try.]
+- As a [who], I want to [need], so that [benefit].
+  How we'll know it works: [something anyone can see or try.]
 
 **Non-goals**
 - [Explicitly out of scope]

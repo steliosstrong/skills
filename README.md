@@ -38,7 +38,7 @@ Copy any `SKILL.md` into your project, or paste it into a chat.
 
 | Skill | What it does | Say something like |
 | --- | --- | --- |
-| [product-scoping-doc](skills/product-scoping-doc/SKILL.md) | Takes your idea, asks a few questions, and gives you a short scope doc with everything you need: what to build, why, how you'll know it worked, and what's still open. | "Scope this out", "write a one-pager for X" |
+| [product-scoping-doc](skills/product-scoping-doc/SKILL.md) | Takes your idea, asks a few questions (or works from the conversation you just had), and gives you a short scope doc with everything you need: what to build, why, two or three user stories with a plain check for each, how you'll know it worked, and what's still open. | "Scope this out", "turn this conversation into a scope" |
 | [design-scoping-doc](skills/design-scoping-doc/SKILL.md) | With or without a product scope, creates a detailed design brief with all the design components you need: look and feel, components and the list of screens. | "Scope the design", "write a design brief" |
 | [ui-design](skills/ui-design/SKILL.md) | Takes a prompt or your first draft (code, URL, screenshots) and gives you screens that don't look AI-generated. | "Design this screen", "polish this draft" |
 | [ui-stress-test](skills/ui-stress-test/SKILL.md) | Takes your page, design or component and tests it against the worst-case data that can break the UI (long names, missing fields, 1,000+ items, emoji). You get what broke and a fix for each. | "Stress-test this page", "try the worst case" |
