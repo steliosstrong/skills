@@ -5,6 +5,10 @@ license: "MIT"
 metadata:
   author: "Stelios Strongylis"
   source: "https://github.com/steliosstrong/skills"
+  title: "UI design"
+  summary: "Make screens that look crafted, not generated."
+  you-get: "Perfectly designed screens"
+  group: "Design"
 ---
 
 # UI Design

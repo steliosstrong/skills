@@ -5,6 +5,10 @@ license: "MIT"
 metadata:
   author: "Stelios Strongylis"
   source: "https://github.com/steliosstrong/skills"
+  title: "Product scoping doc"
+  summary: "Turn an idea into a short scope that a team can act on."
+  you-get: "A one-page scope"
+  group: "Plan"
 ---
 
 # Product Scoping Doc
