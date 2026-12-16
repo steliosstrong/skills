@@ -6,7 +6,7 @@ metadata:
   author: "Stelios Strongylis"
   source: "https://github.com/steliosstrong/skills"
   title: "Website optimization"
-  summary: "Rank higher on Google and get named in AI search answers."
+  summary: "Help Google and AI search find your website."
   you-get: "SEO fixes and a list of every change"
   group: "Launch"
 ---

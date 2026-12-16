@@ -7,7 +7,7 @@ metadata:
   source: "https://github.com/steliosstrong/skills"
   title: "UI design"
   summary: "Make screens that look crafted, not generated."
-  you-get: "Perfectly designed screens"
+  you-get: "Polished screens, ready to review"
   group: "Design"
 ---
 
