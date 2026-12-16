@@ -5,8 +5,8 @@ Claude skills for taking a product from idea to a live, findable website or app.
 Use them in order as a pipeline, or pick one when you need it. Each works on its own.
 
 ```
-product-scoping-doc  →  design-scoping-doc  →  ui-design  →  ui-stress-test  →  website-optimization
-   what and why          how it should feel     the screens    what breaks        ranks and gets cited
+product-scoping-doc  →  design-scoping-doc  →  ui-design  →  ui-stress-test  →  website-optimization  →  noob-code-check
+   what and why          how it should feel     the screens    what breaks        ranks and gets cited     what to improve next
 ```
 
 ## Install
@@ -43,6 +43,7 @@ Copy any `SKILL.md` into your project, or paste it into a chat.
 | [ui-design](skills/ui-design/SKILL.md) | Takes a prompt or your first draft (code, URL, screenshots) and gives you screens that don't look AI-generated. | "Design this screen", "polish this draft" |
 | [ui-stress-test](skills/ui-stress-test/SKILL.md) | Takes your page, design or component and tests it against the worst-case data that can break the UI (long names, missing fields, 1,000+ items, emoji). You get what broke and a fix for each. | "Stress-test this page", "try the worst case" |
 | [website-optimization](skills/website-optimization/SKILL.md) | Ask it to check your website and it fixes what keeps you from ranking in search engines and getting cited by AI search. Then it lists every text it changed for you to review. | "Optimize my website", "why doesn't my site show up?" |
+| [noob-code-check](skills/noob-code-check/SKILL.md) | Takes a GitHub repo link, after a release or when you're new to a product, and gives you a few plain-English suggestions to keep or share with your team. No coding needed. | "/noob-code-check", "run a noob code check on this repo" |
 
 ## Why these exist
 
