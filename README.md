@@ -43,7 +43,7 @@ Copy any `SKILL.md` into your project, or paste it into a chat.
 | [ui-design](skills/ui-design/SKILL.md) | Takes a prompt or your first draft (code, URL, screenshots) and gives you screens that don't look AI-generated. | "Design this screen", "polish this draft" |
 | [ui-stress-test](skills/ui-stress-test/SKILL.md) | Takes your page, design or component and tests it against the worst-case data that can break the UI (long names, missing fields, 1,000+ items, emoji). You get what broke and a fix for each. | "Stress-test this page", "try the worst case" |
 | [website-optimization](skills/website-optimization/SKILL.md) | Ask it to check your website and it fixes what keeps you from ranking in search engines and getting cited by AI search. Then it lists every text it changed for you to review. | "Optimize my website", "why doesn't my site show up?" |
-| [noob-code-check](skills/noob-code-check/SKILL.md) | Takes a GitHub repo link, after a release or when you're new to a product, and shows what could be better in one short plain-English table. Then it fixes what you pick, or writes an explanation to share. No coding needed. | "/noob-code-check", "run a noob code check on this repo" |
+| [noob-code-check](skills/noob-code-check/SKILL.md) | Takes a GitHub repo link, after a release or when you're new to a product, and shows what could be better in one short plain-English table. Then it fixes what you pick, with before and after proof, or writes an explanation to share. Works in checked stages, one at a time. No coding needed. | "/noob-code-check", "run a noob code check on this repo" |
 
 ## Why these exist
 
